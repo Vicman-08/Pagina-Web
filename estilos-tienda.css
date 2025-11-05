@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #1a1a1a;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #64baff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    list-style: none;
+}
+
+.nav-left li, .nav-right li {
+    margin-right: 1.5rem;
+}
+
+.nav-left a, .nav-right a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.nav-left a:hover, .nav-right a:hover {
+    color: #3689e6;
+}
+
+.logomark svg {
+    fill: white;
+}
+
+.nav-right a svg {
+    fill: white;
+    cursor: pointer;
+}
+
+.secondary-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 2rem;
+    background-color: #333333;
+}
+
+.secondary-left, .secondary-right {
+    display: flex;
+    list-style: none;
+}
+
+.secondary-left li {
+    margin-right: 1.5rem;
+}
+
+.secondary-left a, .secondary-right a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.secondary-left a:hover, .secondary-right a:hover {
+    color: #3689e6;
+}
+
+.hero {
+    text-align: left;
+    padding: 4rem 15rem;
+    background-color: #1a1a1a;
+}
+
+.hero h1 {
+    font-size: 2.9rem;
+    margin-bottom: 1.5rem;
+    color: #bdbdbd;
+}
+
+.hero p {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #bdbdbd;
+    line-height: 1.8;
+}
+
+#devices {
+    padding: 2rem 15rem;
+    text-align: left;
+    background-color: #1a1a1a;
+}
+
+#devices h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #bdbdbd;
+}
+
+#devices > p {
+    margin: 0 0 3rem 0;
+    font-size: 1.2rem;
+    color: #bdbdbd;
+    line-height: 1.8;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 100%;
+    text-align: left;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+}
+
+.card-header h3 {
+    font-size: 1.3rem;
+    color: #bdbdbd;
+    transition: color 0.3s ease;
+}
+
+.arrow {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.card-header:hover .arrow {
+    transform: translateX(5px);
+}
+
+.card hr {
+    border: none;
+    height: 1px;
+    background-color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    margin-bottom: 0.8rem;
+    color: #bdbdbd;
+    line-height: 1.6;
+}
+
+.note {
+    margin: 3rem 0 0 0;
+    color: #bdbdbd;
+    font-size: 0.9rem;
+}
+
+.products {
+    padding: 4rem 15rem;
+    text-align: left;
+    background-color: #1a1a1a;
+}
+
+.products h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+    color: #bdbdbd;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 2.5rem;
+    margin: 0;
+}
+
+.product-item {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    background-color: gray;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.product-item img {
+    width: 100%;
+    height: 220px; 
+    object-fit: contain;
+    padding: 1.5rem;
+    background-color: #1a1a1a;
+    transition: transform 0.3s;
+}
+
+.product-item:hover img {
+    transform: scale(1.03);
+}
+
+.product-item h3 {
+    padding: 1.5rem;
+    font-size: 1rem;
+    color: #bdbdbd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+.price {
+    color: #bdbdbd;
+    font-weight: bold;
+    margin-left: 0.5rem;
+}
+
+#shipping {
+    padding: 4rem 15rem;
+    text-align: left;
+    background-color: #1a1a1a;
+}
+
+#shipping h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: #bdbdbd;
+}
+
+#shipping p {
+    margin: 0 0 1.5rem 0;
+    color: #bdbdbd;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+#shipping p:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    background-color: #333;
+    color: #bdbdbd;
+    padding: 1rem;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+}
+
+.footer-left, .footer-right {
+    display: flex;
+    list-style: none;
+}
+
+.footer-left li, .footer-right li {
+    margin-right: 2rem;
+}
+
+.footer-left a, .footer-right a {
+    text-decoration: none;
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.footer-left a:hover, .footer-right a:hover {
+    color: #fff;
+}
+
+@media (max-width: 1200px) {
+    .hero, #devices, .products, #shipping, footer {
+        padding: 3rem 5rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav, .secondary-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+    
+    .nav-left, .nav-right, .secondary-left, .secondary-right {
+        flex-wrap: wrap;
+    }
+    
+    .nav-left li, .nav-right li, .secondary-left li {
+        margin-right: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .cards-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footer-left, .footer-right {
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .hero, #devices, .products, #shipping, footer {
+        padding: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr; 
+        gap: 1.5rem;
+    }
+    
+    .product-item img {
+        height: 200px;
+    }
+}

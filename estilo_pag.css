@@ -1,0 +1,457 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+
+/* Navegación minimalista */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+  padding: 0;
+  transition: var(--transition);
+}
+/* --- CSS Base para el menú (Asegúrate de que tus estilos base ya incluyen esto) --- */
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.nav-content .main-menu {
+    display: flex; /* En desktop, el menú se ve horizontal */
+    list-style: none;
+    gap: 2.5rem;
+}
+
+/* Ocultar la hamburguesa por defecto en desktop */
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    /* Asegúrate de un color visible */
+    color: var(--text-dark, #fff); 
+}
+
+.menu-button svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* El nuevo contenedor de íconos sociales para la derecha */
+.nav-content .right {
+    display: flex; /* Asegura que se vean en línea */
+    gap: 1rem;
+    align-items: center;
+}
+
+/* --- Media Query para CELULARES (Menos de 768px) --- */
+@media (max-width: 768px) {
+    
+    /* 1. MOSTRAR el botón de menú hamburguesa */
+    .menu-button {
+        display: block; 
+        order: 2; /* Para colocarlo entre el logo y los iconos sociales */
+    }
+
+    /* 2. OCULTAR el menú principal por defecto en móviles */
+    .nav-content .main-menu {
+        display: none; /* CLAVE: Oculta la lista en móvil */
+        
+        /* Estilos del menú desplegable */
+        position: absolute;
+        top: 66px; /* Ajusta según la altura real de tu nav */
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: #1a1a1a; /* Color de fondo del nav */
+        border-top: 1px solid #333;
+        padding: 1rem 0;
+        z-index: 999;
+        width: 100%; /* Asegura que ocupe todo el ancho */
+    }
+
+    /* 3. CLASE para MOSTRAR el menú al hacer clic (añadida por JavaScript) */
+    .nav-content .main-menu.open {
+        display: flex; /* CAMBIO CLAVE: Muestra el menú cuando tiene la clase 'open' */
+    }
+
+    .nav-content .main-menu li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #333; /* Separador entre enlaces */
+    }
+    
+    .nav-content .main-menu li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-content .main-menu li a {
+        padding: 0.8rem 0;
+        display: block;
+        font-size: 1rem;
+    }
+    
+    /* Reordenar los elementos en el nav-content para que se vean bien */
+    .nav-content {
+        justify-content: space-between;
+    }
+    
+    /* Los iconos sociales (derecha) */
+    .nav-content .right {
+        order: 3; /* Coloca los iconos sociales al final */
+    }
+    
+    /* El logo */
+    .logomark {
+        order: 1; /* Coloca el logo al inicio */
+    }
+}
+
+/* --- Media Query para Desktop (Asegura que el menú siempre se vea en grande) --- */
+@media (min-width: 769px) {
+    /* Por si acaso se queda la clase 'open' */
+    .nav-content .main-menu.open {
+        display: flex !important;
+    }
+}
+.logomark svg {
+  width: 24px;
+  height: 24px;
+  transition: var(--transition);
+}
+
+.logomark:hover svg {
+  opacity: 0.7;
+}
+
+.nav-content .right {
+  gap: 1rem;
+}
+
+.nav-content .right a {
+  font-size: 1.1rem;
+  opacity: 0.7;
+}
+
+.nav-content .right a:hover {
+  opacity: 1;
+}
+
+
+/* Navegación minimalista */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+  padding: 0;
+  transition: var(--transition);
+}
+
+.nav-content {
+  max-width: 100%; /* Cambiar de 1400px a 100% */
+  margin: 0; /* Eliminar el auto para que no centre */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem; /* Mantener el padding lateral */
+}
+
+.nav-content ul {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.nav-content ul li {
+  margin: 0;
+}
+
+.nav-content a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 400;
+  font-size: 0.95rem;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-content a:not(.logomark):hover {
+  color: var(--primary-color);
+}
+
+.logomark {
+  display: flex;
+  align-items: center;
+}
+
+.logomark svg {
+  width: 24px;
+  height: 24px;
+  transition: var(--transition);
+}
+
+.logomark:hover svg {
+  opacity: 0.7;
+}
+
+.nav-content .right {
+  gap: 1rem;
+}
+
+.nav-content .right a {
+  font-size: 1.1rem;
+  opacity: 0.7;
+}
+
+.nav-content .right a:hover {
+  opacity: 1;
+}
+
+/* Menú hamburguesa */
+.menu-button {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+/* Tarjetas superiores */
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 40px 0;
+}
+
+.tarjeta {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 320px;
+  transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+  transform: scale(1.03);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.tarjeta p {
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+.autor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px 15px 15px;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.autor img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* Más historias */
+.mas-historias {
+  width: 80%;
+  margin: auto;
+}
+
+.mas-historias h2 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.historia {
+  display: flex;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+
+.historia.grande img {
+  width: 100%;
+  height: 350px;
+}
+
+.historia .texto {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.historia h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.historia p {
+  color: #bbb;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.historia span {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.mas-historias .mas {
+  display: inline-block;
+  color: #4ba3ff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 15px;
+}
+.mas-historias .punto {
+  
+  color: #4ba3ff;
+  text-decoration: none;
+  font-weight: 800;
+  margin-top: 9%;
+}
+
+.mas-historias .mas:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin: 40px 0;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #4ba3ff;
+  text-decoration: none;
+}
+
+/* --- Media Queries para la Responsividad --- */
+
+/* 💻 Dispositivos de tamaño medio (ej: Tablets, Laptops pequeñas) - Menos de 1024px */
+@media (max-width: 1024px) {
+    /* Ajustes para el contenido principal si lo tienes */
+    .mas-historias {
+        width: 90%; /* Aumentar el ancho para aprovechar el espacio */
+    }
+
+    /* Tarjetas: Asegura que el flex-wrap haga su trabajo y que se vean bien */
+    .tarjetas {
+        padding: 30px 15px;
+    }
+
+    .tarjeta {
+        width: 45%; /* Permite que quepan dos tarjetas por fila en modo horizontal */
+        max-width: 320px; /* Limita un poco el crecimiento si la pantalla es muy grande */
+    }
+
+    /* Historias: Diseño más apilado para evitar que el texto sea muy estrecho */
+    .historia {
+        flex-direction: column; /* Apila imagen y texto */
+    }
+    
+    .historia.grande img {
+        height: auto; /* Altura automática, no tan fija */
+    }
+}/* Necesitas esta regla para el CSS base de la hamburguesa */
+.menu-button svg {
+    width: 28px;
+    height: 28px;
+    color: var(--text-dark, #fff); /* Asegúrate de usar un color visible */
+}
+
+/* 📱 Dispositivos pequeños (ej: Celulares, Tablets pequeñas) - Menos de 768px */
+@media (max-width: 768px) {
+    /* Mostrar el botón de menú hamburguesa */
+    .menu-button {
+        display: block; 
+        /* Lo movemos para que esté en el lugar correcto, entre el logo y los iconos */
+        order: 2;
+    }
+
+    /* Ocultar el menú principal por defecto en móviles */
+    .nav-content ul {
+        display: none; 
+        
+        /* Estilos del menú desplegable */
+        position: absolute;
+        top: 66px; /* Ajusta según la altura real de tu nav */
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: #1a1a1a; /* Fondo oscuro del menú */
+        border-top: 1px solid #333;
+        padding: 1rem 0;
+        z-index: 999;
+    }
+
+    /* Clase que se añade con JavaScript para mostrar el menú */
+    .nav-content ul.open {
+        display: flex; /* CAMBIO CLAVE: Muestra el menú cuando tiene la clase 'open' */
+    }
+
+    .nav-content ul li {
+        width: 100%;
+        text-align: center;
+        padding: 0.5rem 0;
+    }
+    
+    .nav-content ul li a {
+        padding: 0.8rem 0;
+        display: block;
+        color: #ddd;
+        font-size: 1rem;
+    }
+
+    /* Para que el logo, el menú (oculto) y los iconos de la derecha no interfieran */
+    .nav-content {
+        justify-content: space-between;
+    }
+}
+
+/* Regla para ocultar la hamburguesa en pantallas grandes */
+@media (min-width: 769px) {
+    .menu-button {
+        display: none;
+    }
+    /* Asegura que el menú siempre se vea en pantallas grandes */
+    .nav-content ul {
+        display: flex !important; 
+    }
+}

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="El sustituto de Windows y macOS hecho a conciencia, potente y ético">
+    <title>Un sustituto hecho a conciencia, potente y ético para Windows y macOS · elementary OS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type="text/css" href="estilosW.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="page-index">
+    <nav>
+        <div class="nav-content">
+            <button class="menu-button" id="menu-toggle" aria-label="Toggle navigation">
+                <svg xmlns="http://www.w3.org/2000/svg" height="28" width="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <ul class="main-menu">
+                <li>
+                    <a href="index.html" class="logomark">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="22" width="22" viewBox="0 0 22 22">
+                            <path d="M11 0C4.926 0 0 4.926 0 11s4.926 11 11 11 11-4.926 11-11S17.074 0 11 0zm-.02 1.049h.002a.07.07 0 00.018 0c4.548 0 8.384 3.052 9.57 7.217a17.315 17.315 0 01-4.213 5.496c-.847.733-1.773 1.383-2.79 1.842-1.018.458-2.136.719-3.247.656a5.6 5.6 0 01-2.271-.633 18.276 18.276 0 005.078-4.12c.956-1.116 1.791-2.39 2.115-3.833.165-.722.19-1.48.04-2.207a4.079 4.079 0 00-.999-1.965 4.013 4.013 0 00-1.855-1.098 4.85 4.85 0 00-2.153-.078c-1.423.261-2.693 1.086-3.705 2.108-1.787 1.8-2.89 4.34-2.687 6.875.102 1.267.524 2.511 1.252 3.554.143.205.302.398.467.584a16.228 16.228 0 01-3.086.739A9.946 9.946 0 0110.98 1.049zm.07 2.02c.004-.001.016.002.012.001.692 0 1.387.211 1.936.627a3.2 3.2 0 011.068 1.49 4.12 4.12 0 01.192 1.848c-.143 1.243-.77 2.388-1.533 3.393-1.354 1.778-3.156 3.203-5.159 4.2-.19.095-.386.187-.582.274a5.114 5.114 0 01-1.05-1.295c-.59-1.044-.784-2.284-.67-3.482.116-1.199.526-2.356 1.082-3.43.643-1.244 1.516-2.418 2.732-3.09a4.14 4.14 0 011.973-.537zm9.83 6.81c.042.367.071.739.071 1.117 0 5.497-4.452 9.953-9.95 9.953a9.917 9.917 0 01-7.59-3.53 18.138 18.138 0 003.17-1.06c.461.346.967.634 1.507.84 1.59.61 3.392.52 4.996-.035 1.603-.555 3.021-1.549 4.256-2.705a18.264 18.264 0 003.54-4.58z"/>
+                        </svg>
+                    </a>
+                </li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="desarrollador.html">Desarrollar</a></li>
+                <li><a href="participa.html">Participa</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                </ul>
+
+            <ul class="social-menu right">
+                <li><a href="#" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+                <li><a href="#" aria-label="Mastodon" title="Mastodon"><i class="fab fa-mastodon"></i></a></li>
+                <li><a href="#" aria-label="Discord" title="Discord"><i class="fab fa-discord"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <div id="content-container">
+        <div class="section--hero section--stretched">
+            <div class="section__detail grid">
+                <div class="whole">
+                    <h1 id="logotype" alt="elementary OS">elementary OS</h1>
+                    <p>El sustituto de Windows y macOS hecho a conciencia, potente y ético</p>
+                </div>
+            </div>
+
+            <div class="section__showcase">
+                <img class="bg" src="https://elementary.io/images/home/notebook.jpg" alt="Computador portátil genérico"/>
+                <img src="https://elementary.io/images/screenshots/desktop.jpg" alt="Escritorio de elementary OS 8"/>
+            </div>
+
+            <div id="amounts-container">
+        
+                <div id="amounts">
+                    <h4 id="pay-what-you-want">Pague lo que pueda:</h4>
+                    
+                    <div id="choice-buttons">
+                        <button value="10" class="payment-button target-amount">$10</button>
+                        <button value="20" class="payment-button target-amount checked">$20</button>
+                        <button value="30" class="payment-button target-amount">$30</button>
+                        
+                        <div>
+                            <span class="pre-amount">$</span>
+                            <input type="text" placeholder="Personalizado" id="amount-custom" class="button small-button target-amount">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <form id="payment-form" action="/api/create-checkout-session" method="POST">
+                        <button type="submit" id="download" class="suggested-action">Comprar elementary OS</button>
+                        <input type="hidden" name="amount" id="hidden-amount" value="2000"/> 
+                        <input type="hidden" name="description" value="Circe 8.0.2"/>
+                    </form>
+                    
+                    <p class="small-label">
+                        <span data-l10n-off="1">elementary OS 8.0.2 Circe (3.3 GB)</span><br>
+                        <a href="docs/installation#recommended-system-specifications" target="_blank" rel="noopener">Requisitos recomendados del sistema</a> |
+                        <a href="https://github.com/elementary/os/wiki/OS-8-FAQ" target="_blank" rel="noopener">Preguntas frecuentes</a>
+                    </p>
+                </div>
+            </div>
+                        
+        </div>
+
+        <div id="whats-new" class="grey">
+            <div class="grid">
+                <div class="whole">
+                    <img src="unnamed.png" alt="elementary OS Logo">
+                    <h2>Qué hay de nuevo en elementary OS 8</h2>
+                    <p>¡Sin preocupaciones, nosotros nos preocupamos por ti! elementary OS 8 trae la Sesión segura, que verifica que las aplicaciones respeten tu privacidad y pidan siempre tu consentimiento, un nuevo Dock con características productivas de multitarea y manejo de ventanas, y empodera nuestra comunidad a través del Diseño Inclusivo.</p>
+                    <a href="https://blog.elementary.io/os-8-available-now/" target="_blank" rel="noopener" class="read-more">Lea el anuncio</a>
+                </div>
+            </div>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="im1.jpg" alt="More Apps, More Features" class="blog-card-image">
+                    <div class="blog-card-content">
+                        <h3 class="blog-card-title">More Apps, More Features, More Cowbell!</h3>
+                        <p class="blog-card-subtitle">Updates for OS 8 and Early Access</p>
+                        <div class="blog-card-meta">
+                            <img src="pe.jpg" alt="Danielle Foré" class="blog-card-avatar">
+                            <span class="blog-card-author">Danielle Foré</span>
+                            <span class="blog-card-date">Sun, Oct 5, 2025</span>
+                            <span class="blog-card-read-time">8 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="im2.jpg" alt="elementary OS 8.0.2" class="blog-card-image">
+                    <div class="blog-card-content">
+                        <h3 class="blog-card-title">elementary OS 8.0.2 Available Now</h3>
+                        <p class="blog-card-subtitle">More reliable and accessible than ever</p>
+                        <div class="blog-card-meta">
+                            <img src="pe.jpg" alt="Danielle Foré" class="blog-card-avatar">
+                            <span class="blog-card-author">Danielle Foré</span>
+                            <span class="blog-card-date">Sun, Sep 21, 2025</span>
+                            <span class="blog-card-read-time">4 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="im3.png" alt="Developer Tools" class="blog-card-image">
+                    <div class="blog-card-content">
+                        <h3 class="blog-card-title">Developer Tools, Hardware Enablement, and Multitasking Futures</h3>
+                        <p class="blog-card-subtitle">Updates for OS 8 and Early Access</p>
+                        <div class="blog-card-meta">
+                            <img src="pe.jpg" alt="Danielle Foré" class="blog-card-avatar">
+                            <span class="blog-card-author">Danielle Foré</span>
+                            <span class="blog-card-date">Sun, Aug 10, 2025</span>
+                            <span class="blog-card-read-time">7 min read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="appcenter">
+            <div class="app-display app-display--overflow">
+                <img class="app-display__image" src="https://elementary.io/images/screenshots/appcenter.png" alt="Página de inicio del Centro de Aplicaciones de elementary OS"/>
+                <div class="app-display__description">
+                    <img src="https://elementary.io/images/icons/apps/128/system-software-install.svg" alt="Icono del Centro de Aplicaciones de elementary"/>
+                    <h2>Consígalo en el <strong>Centro de Aplicaciones</strong></h2>
+                    <p>Obtenga aplicaciones gratuitas y de pago en el Centro de Aplicaciones, la tienda de aplicaciones de código abierto y que permite que pague lo que usted quiera, para desarrolladores independientes. Cada aplicación ha sido revisada y seleccionada por elementary para garantizar una experiencia nativa, segura y que respete tu privacidad.</p>
+                    <div class="buttons">
+                        <a href="https://appcenter.elementary.io" target="_blank" rel="noopener" class="button flat">Descubra aplicaciones en el Centro de Aplicaciones</a>
+                        <a href="https://blog.elementary.io/tags#appcenter-spotlight" target="_blank" rel="noopener" class="button flat">Lea el blog del Centro de aplicaciones</a>
+                        <a href="developer" class="button flat">Conviértase en desarrollador</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="workflow" class="workflow-section">
+    <div class="workflow-header">
+        <h1>Productividad y diversión al máximo.</h1>
+        <p>
+            Eleve su productividad y concentración con la Vista Multitarea, el modo minipantalla, la función No molestar y mucho más.
+            O ponga todo el trabajo a un lado mientras ve videos o juega.
+        </p>
+    </div>
+
+    <div class="workflow-grid">
+        <div class="workflow-item">
+            <img src="ima.png" alt="Vista Multitarea">
+            <h3>Vista Multitarea</h3>
+            <p>
+                Las áreas de trabajo le ayudan a organizar sus tareas pendientes. Separe el trabajo del ocio, pero ambos quedando a un solo toque de distancia.
+            </p>
+        </div>
+
+        <div class="workflow-item">
+            <img src="ima1.png" alt="Modo minipantalla">
+            <h3>Modo minipantalla</h3>
+            <p>
+                Si se trata de una película, un juego o un proceso de la terminal, el modo mini-pantalla le permite estar al tanto de una cosa mientras trabaja en otra.
+            </p>
+        </div>
+
+        <div class="workflow-item">
+            <img src="ima2.png" alt="No molestar">
+            <h3>No molestar</h3>
+            <p>
+                Apártelo todo y conserve su concentración en el trabajo, o mantenga a raya todas las notificaciones mientras mira una película. El modo No molestar interrumpe la emisión de notificaciones.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="apps" class="apps-section">
+    <div class="apps-overlay">
+        <div class="apps-content">
+            <h2>Solo con las aplicaciones que necesita, sin relleno.</h2>
+            <p>
+                El sistema operativo elementary incluye un conjunto de aplicaciones cuidadosamente seleccionadas para responder a las necesidades diarias,
+                de tal manera que pueda aprovechar más su equipo sin tener que lidiar con <i>bloatware</i>.
+            </p>
+
+            <div class="apps-grid">
+                <div class="app-item">
+                    <img src="ap1.jpg" alt="Música">
+                    <span>Música →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap2.jpg" alt="Web">
+                    <span>Web →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap3.jpg" alt="Correo">
+                    <span>Correo →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap4.jpg" alt="Fotos">
+                    <span>Fotos →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap5.jpg" alt="Videos">
+                    <span>Videos →</span>
+                </div>
+            </div>
+
+            <div class="apps-grid second-row">
+                <div class="app-item">
+                    <img src="ap6.jpg" alt="Calendario">
+                    <span>Calendario →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap7.jpg" alt="Archivos">
+                    <span>Archivos →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap8.jpg" alt="Terminal">
+                    <span>Terminal →</span>
+                </div>
+                <div class="app-item">
+                    <img src="ap9.jpg" alt="Code">
+                    <span>Code →</span>
+                </div>
+                <div class="app-item">
+                    <img src="app1.jpg" alt="Cámara">
+                    <span>Cámara →</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <section id="tiempo-limites" class="tiempo-section">
+    <div class="tiempo-container">
+        <div class="tiempo-texto">
+            <div class="titulo-icono">
+                <img src="images/icono-tiempo.png" alt="Tiempo en pantalla">
+                <h2>Tiempo en pantalla y límites</h2>
+            </div>
+
+            <div class="tiempo-bloque">
+                <h3>🕒 Tiempo en pantalla</h3>
+                <p>
+                    Establezca límites de tiempo según el usuario para los días de la semana,
+                    fines de semana o ambos.
+                </p>
+            </div>
+
+            <div class="tiempo-bloque">
+                <h3>🌐 Uso de internet</h3>
+                <p>
+                    Gestione los sitios web permitidos. Las reglas afectan todas las aplicaciones
+                    de la cuenta de usuario escogida, aunque utilice un navegador web distinto.
+                </p>
+            </div>
+
+            <div class="tiempo-bloque">
+                <h3>⚙️ Gestione las aplicaciones</h3>
+                <p>
+                    Elija qué aplicaciones son seguras para que accedan usted o sus hijos.
+                    Además, opcionalmente, permita el acceso por medio de una contraseña.
+                </p>
+            </div>
+        </div>
+
+        <div class="tiempo-imagen">
+            <img src="ima3.png" alt="Interfaz tiempo en pantalla">
+        </div>
+    </div>
+</section>
+<section id="codigo-abierto" class="open-source-section">
+    <div class="open-source-content">
+        <h2>Todo lo que hacemos es de código abierto</h2>
+        <p>
+            Nuestra plataforma consiste totalmente de componentes de código abierto y
+            se basa en una plataforma sólida de programas libres (como GNU/Linux).
+            Además, colaboramos de manera activa con el ecosistema para mejorarlo para todos.
+        </p>
+        <a href="#" class="open-link">Explore nuestras tecnologías →</a>
+    </div>
+
+    <div class="open-cards">
+        <div class="open-card">
+            <h3>Seguro y respetuoso de la privacidad</h3>
+            <p>
+                Como el código fuente está disponible para su revisión, cualquiera (un investigador de seguridad,
+                un usuario preocupado o un fabricante que incluye el sistema en sus equipos) puede verificar que el
+                <i>software</i> es seguro y no filtra información personal.
+            </p>
+            <a href="#" class="open-link">Avisos de seguridad →</a>
+        </div>
+
+        <div class="open-card">
+            <h3>Hecho para los desarrolladores</h3>
+            <p>
+                Tanto si su aplicación puede beneficiarse de una función o API nueva del sistema, como si tiene curiosidad
+                por saber cómo se ha creado una prestación o una pauta de diseño existentes, usted tiene acceso completo
+                a nuestro código fuente. Cópielo, aprenda de él, modifíquelo y redistribúyalo.
+            </p>
+            <a href="#" class="open-link">Participa →</a>
+        </div>
+    </div>
+</section>
+<section class="shortcuts-section">
+    <div class="shortcuts-container">
+        <div class="shortcuts-image">
+            <img src="ima4.png" alt="Atajos de teclado en elementary OS">
+        </div>
+        <div class="shortcuts-text">
+            <h2>Fáciles de usar.<br>Ideales para un uso eficiente del teclado.</h2>
+            <p>
+                elementary OS está diseñado para que sea fácil de entender y de usar para el nuevo usuario.
+                Esto no quiere decir que sea limitado; los potentes y personalizables atajos de teclado
+                garantizan mantenerse productivo, ya sea el primer o el enésimo día que uses elementary.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+        <section id="privacy">
+    <div class="privacy-container">
+        <h2>Respeto por la privacidad. En todos los ámbitos.</h2>
+        <p class="privacy-description">
+            Sus datos siempre le pertenecen a usted, y solo a usted. No realizamos acuerdos publicitarios
+            ni recopilamos datos personales confidenciales. Nos financian directamente nuestros usuarios
+            que pagan lo que quieren por elementary OS y por las aplicaciones del Centro de Aplicaciones.
+            Y así es como debe ser.
+        </p>
+        <a class="privacy-link" href="privacy">Nuestra normativa de privacidad →</a>
+
+        <div class="privacy-grid">
+            <div class="privacy-item">
+                <h4>🎤 Sin escuchas</h4>
+                <p>
+                    elementary OS le ayuda a controlar el comportamiento de las aplicaciones. Cuando una
+                    aplicación use el micrófono, se muestra un indicador para informar acerca de ello.
+                    Cuando una aplicación utilice demasiada energía, el indicador de energía lo marcará.
+                </p>
+            </div>
+
+            <div class="privacy-item">
+                <h4>🔒 Permisos</h4>
+                <p>
+                    Cuando una aplicación quiera acceder a sus datos o dispositivos, deberá pedir permiso
+                    de forma explícita. Revisamos todas las aplicaciones del Centro de Aplicaciones para
+                    garantizar que utilicen adecuadamente los permisos, y siempre podrá revocarlos en la
+                    Configuración del Sistema.
+                </p>
+            </div>
+
+            <div class="privacy-item">
+                <h4>🧹 Mantenimiento</h4>
+                <p>
+                    elementary OS mantiene ordenados los archivos temporales y los de la papelera de forma
+                    automática. Esto no solo ahorra espacio del dispositivo, sino que ayuda a garantizar que
+                    sus datos privados no vuelvan a atormentarlo después.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="cta">
+        <img src="unnamed.png" alt="Logotipo de elementary OS">
+        <h1>Descargar elementary OS</h1>
+        <p>El sustituto de Windows y macOS hecho a conciencia, potente y ético</p>
+        <a class="button suggested-action" href="#">Pague lo que pueda</a>
+    </div>
+
+    <div class="reviews">
+        <div>
+            <img src="le.jpg" alt="Wired">
+            <p>«elementary OS es diferente… un sistema operativo hermoso y potente».</p>
+        </div>
+        <div>
+            <img src="le.jpg" alt="Ars Technica">
+            <p>«No estorba y permite concentrarse en lo que necesitas para hacer tu trabajo».</p>
+        </div>
+        <div>
+            <img src="le.jpg" alt="Forbes">
+            <p>«He sido más productivo las últimas dos semanas utilizando elementary OS».</p>
+        </div>
+        <div>
+            <img src="le.jpg" alt="MacLife">
+            <p>«Una plataforma rápida y de bajo mantenimiento que se puede instalar en cualquier equipo».</p>
+        </div>
+        <div>
+            <img src="le.jpg" alt="Lifehacker">
+            <p>«Ligero y rápido… y con una verdadera noción de diseño y estética».</p>
+        </div>
+    </div>
+
+    <footer>
+        <div>
+            <p>Copyright © 2025 elementary, Inc.</p>
+            <div class="popover">
+                <a href="#"><i class="far fa-language"></i> Idioma</a>
+            </div>
+        </div>
+        <ul>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Marca</a></li>
+            <li><a href="#">OEMs</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Equipo</a></li>
+            <li><a href="#">Código abierto</a></li>
+        </ul>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Funcionalidad del Menú Hamburguesa
+            const menuToggle = document.getElementById('menu-toggle');
+            const navMenu = document.querySelector('.main-menu'); 
+            
+            if (menuToggle && navMenu) {
+                menuToggle.addEventListener('click', () => {
+                    navMenu.classList.toggle('open');
+                });
+            }
+
+            // 2. Funcionalidad de los Botones de Precio
+            const paymentButtons = document.querySelectorAll('.payment-button');
+            const customInput = document.getElementById('amount-custom');
+            const hiddenAmount = document.getElementById('hidden-amount');
+
+            // Función para actualizar el monto
+            const updateAmount = (amount) => {
+                // El monto en el hidden input debe ser en centavos (ej: $20 = 2000)
+                hiddenAmount.value = amount * 100;
+            };
+
+            // Manejar clics en botones preestablecidos
+            paymentButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Desmarcar todos los botones
+                    paymentButtons.forEach(btn => btn.classList.remove('checked'));
+                    customInput.value = ''; // Limpiar campo personalizado
+                    
+                    button.classList.add('checked');
+                    updateAmount(parseInt(button.value));
+                });
+            });
+
+            // Manejar entrada personalizada
+            customInput.addEventListener('input', () => {
+                // Desmarcar todos los botones preestablecidos
+                paymentButtons.forEach(btn => btn.classList.remove('checked'));
+                
+                let amount = parseInt(customInput.value) || 0; // Usar 0 si no es un número válido
+                if (amount > 0) {
+                    // Puedes establecer un límite mínimo aquí si lo deseas
+                    updateAmount(amount);
+                }
+            });
+
+            // Establecer el valor inicial del input personalizado a vacío al cargar
+            customInput.value = '';
+        });
+    </script>
+</body>
+</html>
+
+    
